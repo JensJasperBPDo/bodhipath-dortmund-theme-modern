@@ -3,7 +3,7 @@ Theme Name: Bodhi Path Dortmund Modern
 Theme URI: https://www.bodhipath-dortmund.de
 Author: Bodhi Path Dortmund e.V.
 Description: Zweiter, jüngerer Entwurf für die Website von Bodhi Path Dortmund: große Fotos, kräftige Schrift, Handy zuerst (KI-unterstützt erstellt).
-Version: 0.1.18
+Version: 0.1.19
 Requires at least: 6.5
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -426,3 +426,6 @@ main .bp-tiles{padding-bottom:0!important}
 /* Überschriften-Skala (einheitlich): Seiten-h1 wie Hauptbild max. 44 px, h2 max. 32 px, h3 22 px, alles fett */
 .bp-section h2,.bp-tint h2,.bp-about h2,.wp-block-post-content h2{font-size:clamp(24px,2.6vw,32px);line-height:1.2;font-weight:700}
 .wp-block-post-content h3,.bp-card h3,.bp-tile h3{font-weight:700}
+
+/* Überschriften nicht fett (400), einheitlich mit dem ersten Theme */
+h1,h2,h3,.bp-hero-full h1,.bp-donate h2,.wp-block-post-content :is(h1,h2,h3),.bp-section h2,.bp-tint h2,.bp-about h2,.bp-page h1,.bp-card :is(h2,h3),.bp-tile h3,.bp-teacher :is(h2,h3){font-weight:400!important}
