@@ -3,7 +3,7 @@ Theme Name: Bodhi Path Dortmund Modern
 Theme URI: https://www.bodhipath-dortmund.de
 Author: Bodhi Path Dortmund e.V.
 Description: Zweiter, jüngerer Entwurf für die Website von Bodhi Path Dortmund: große Fotos, kräftige Schrift, Handy zuerst (KI-unterstützt erstellt).
-Version: 0.1.1
+Version: 0.1.2
 Requires at least: 6.5
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -298,7 +298,7 @@ h1,h2,h3{color:var(--m-ink);letter-spacing:-.02em}
 .bp-kicker{color:var(--m-blue);letter-spacing:.12em}
 
 /* Hero: Vollbild-Foto, riesige Überschrift */
-.bp-hero-full{position:relative;min-height:78vh;display:flex;align-items:flex-end;background:linear-gradient(180deg,rgba(11,42,74,.15) 0%,rgba(11,42,74,.88) 100%),url("assets/images/altar-buehne.jpg") center/cover no-repeat;border-radius:0 0 36px 36px;overflow:hidden;box-sizing:border-box}
+.bp-hero-full{position:relative;min-height:78vh;display:flex;align-items:flex-end;background:linear-gradient(180deg,rgba(11,42,74,0) 25%,rgba(11,42,74,.78) 100%),url("assets/images/stupa.jpg") center 35%/cover no-repeat;border-radius:0 0 36px 36px;overflow:hidden;box-sizing:border-box}
 .bp-hero-inner{max-width:1200px;margin:0 auto;padding:96px 24px 64px;width:100%;box-sizing:border-box;display:flex;flex-direction:column;gap:22px}
 .bp-hero-full .bp-kicker{color:var(--m-gold)}
 .bp-hero-full h1{color:#fff;font-size:clamp(40px,8.5vw,96px);font-weight:700;line-height:1.02;letter-spacing:-.035em;margin:0;max-width:13ch}
@@ -321,22 +321,22 @@ h1,h2,h3{color:var(--m-ink);letter-spacing:-.02em}
 .bp-card .wp-block-post-date,.bp-date{color:var(--m-coral);font-weight:700}
 .bp-card .wp-block-read-more{color:var(--m-blue)}
 
-/* Termine: dunkles Band */
-.bp-tint{background:var(--m-navy);color:#fff;border-radius:36px;padding:72px 0;margin-top:88px}
-.bp-tint h2,.bp-tint h3{color:#fff}
-.bp-tint .bp-event{background:rgba(255,255,255,.08);box-shadow:none;border:1px solid rgba(255,255,255,.14)}
-.bp-tint .bp-event p{color:#D6E2F0}
-.bp-tint .bp-event .bp-when{color:var(--m-gold)}
-.bp-tint .bp-event .bp-note{color:#A9BDD3}
-.bp-tint .bp-event a{color:#fff}
+/* Termine: helles Band */
+.bp-tint{background:#E3EEFF;color:var(--m-ink);border-radius:36px;padding:72px 0;margin-top:88px}
+.bp-tint h2,.bp-tint h3{color:var(--m-ink)}
+.bp-tint .bp-event{background:#fff;box-shadow:0 8px 24px rgba(11,42,74,.08);border:0}
+.bp-tint .bp-event p{color:var(--m-mute)}
+.bp-tint .bp-event .bp-when{color:var(--m-coral)}
+.bp-tint .bp-event .bp-note{color:#5C6975}
+.bp-tint .bp-event a{color:var(--m-blue)}
 .bp-card--blue{background:var(--m-gold)!important;border:0!important}
 .bp-card--blue h3,.bp-card--blue p,.bp-card--blue .bp-when{color:var(--m-ink)!important}
 .bp-card--blue .btn-gold .wp-block-button__link{background:var(--m-ink);color:#fff}
-.bp-tint .bp-cal{background:#fff;color:var(--m-ink);border-radius:28px;padding:28px}
+.bp-tint .bp-cal{background:#fff;color:var(--m-ink);border-radius:28px;padding:28px;box-shadow:0 8px 24px rgba(11,42,74,.08)}
 .bp-tint .bp-cal h3{color:var(--m-ink)}
-.bp-cal-tabs{border-color:var(--m-navy)}
-.bp-cal-tabs button{color:var(--m-navy)}
-.bp-cal-tabs button[aria-pressed="true"]{background:var(--m-navy);color:#fff}
+.bp-cal-tabs{border-color:var(--m-blue)}
+.bp-cal-tabs button{color:var(--m-blue)}
+.bp-cal-tabs button[aria-pressed="true"]{background:var(--m-blue);color:#fff}
 
 /* Über uns und Kacheln */
 .bp-pic img,.bp-photo img{border-radius:32px}
@@ -349,9 +349,10 @@ h1,h2,h3{color:var(--m-ink);letter-spacing:-.02em}
 .bp-tile:nth-child(4){background:#FFD9D5}
 .bp-tile h3{font-size:28px;font-weight:700}
 .bp-tile p{color:var(--m-mute)}
-.bp-donate{background:var(--m-ink);border-radius:36px 36px 0 0}
+.bp-donate{background:#2563D8;border-radius:36px 36px 0 0}
 .bp-donate h2{color:#fff;font-weight:700;font-size:clamp(28px,4vw,44px);letter-spacing:-.03em}
-.bp-donate p{color:#C9D3DE}
+.bp-donate p{color:#E6EEFF}
+.bp-donate .btn-gold .wp-block-button__link{background:var(--m-gold);color:var(--m-ink)}
 
 /* Unterseiten */
 .wp-block-post-content h1,.bp-page h1{font-size:clamp(34px,6vw,64px);font-weight:700;letter-spacing:-.03em;line-height:1.05}
