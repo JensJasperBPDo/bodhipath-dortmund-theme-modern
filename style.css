@@ -3,7 +3,7 @@ Theme Name: Bodhi Path Dortmund Modern
 Theme URI: https://www.bodhipath-dortmund.de
 Author: Bodhi Path Dortmund e.V.
 Description: Zweiter, jüngerer Entwurf für die Website von Bodhi Path Dortmund: große Fotos, kräftige Schrift, Handy zuerst (KI-unterstützt erstellt).
-Version: 0.1.11
+Version: 0.1.12
 Requires at least: 6.5
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -387,6 +387,19 @@ h1,h2,h3{color:var(--m-ink);letter-spacing:-.02em}
 .mailpoet_form .mailpoet_submit:hover{filter:brightness(.95)}
 .mailpoet_form input.mailpoet_text{padding:12px!important;font-size:16px!important;border:1px solid #AEBBC6!important;border-radius:8px!important;box-sizing:border-box;width:100%}
 
-/* Einheitlicher Abstand zwischen Kopfzeile und erstem Inhalt auf allen Unterseiten */
-.wp-block-post-content>*:first-child{margin-top:0!important;padding-top:32px!important}
-@media (max-width:599px){.wp-block-post-content>*:first-child{padding-top:20px!important}}
+/* === Einheitliche Abstände: zwei Werte (32 px klein, 64 px groß; Handy 20/40) === */
+:root{--bp-abstand-klein:32px;--bp-abstand-gross:64px}
+/* Unterseiten: Kopfzeile bis erstes Element */
+.wp-block-post-content>*:first-child{margin-top:0!important;padding-top:var(--bp-abstand-klein)!important}
+/* Unterseiten: Einleitung bis Inhalt und Block zu Block */
+.wp-block-post-content>.wp-block-group:not(:first-child):not(.bp-tint){padding-top:0!important;margin-top:var(--bp-abstand-klein)!important}
+.wp-block-post-content>.wp-block-group:not(:last-child):not(.bp-tint){padding-bottom:0!important}
+.wp-block-post-content>.bp-tint{margin-top:var(--bp-abstand-gross)!important}
+/* Startseite: große Abschnitte */
+main>.bp-hero{padding-top:var(--bp-abstand-klein)!important;padding-bottom:var(--bp-abstand-klein)!important}
+main>.bp-section{padding-bottom:0!important}
+main>.bp-hero+.bp-section{padding-top:var(--bp-abstand-klein)!important}
+@media (max-width:599px){
+ :root{--bp-abstand-klein:20px;--bp-abstand-gross:40px}
+ main>.bp-section{padding-top:var(--bp-abstand-gross)}
+}
