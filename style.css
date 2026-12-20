@@ -3,7 +3,7 @@ Theme Name: Bodhi Path Dortmund Modern
 Theme URI: https://www.bodhipath-dortmund.de
 Author: Bodhi Path Dortmund e.V.
 Description: Zweiter, jüngerer Entwurf für die Website von Bodhi Path Dortmund: große Fotos, kräftige Schrift, Handy zuerst (KI-unterstützt erstellt).
-Version: 0.1.12
+Version: 0.1.13
 Requires at least: 6.5
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -254,7 +254,7 @@ h1,h2,h3{color:#1F2A33}
 }
 
 /* Lernen: Banner direkt unter der Kopfzeile bekommt Abstand und volle Breite wie im Entwurf */
-.wp-block-post-content>.wp-block-group:first-child:has(>.bp-ar-banner){margin-top:32px!important;max-width:1200px!important;margin-left:auto!important;margin-right:auto!important}
+.wp-block-post-content>.wp-block-group:first-child:has(>.bp-ar-banner){margin-top:0!important;max-width:1200px!important;margin-left:auto!important;margin-right:auto!important}
 
 /* Fußzeile: Name, Adresse und E-Mail eng untereinander */
 .bp-footer>.wp-block-group:not(.bp-links){gap:0!important;row-gap:0!important}
@@ -399,7 +399,17 @@ h1,h2,h3{color:var(--m-ink);letter-spacing:-.02em}
 main>.bp-hero{padding-top:var(--bp-abstand-klein)!important;padding-bottom:var(--bp-abstand-klein)!important}
 main>.bp-section{padding-bottom:0!important}
 main>.bp-hero+.bp-section{padding-top:var(--bp-abstand-klein)!important}
+main>*+*{margin-top:0!important;margin-block-start:0!important}
+main>.bp-tint,main>.bp-donate{margin-top:var(--bp-abstand-gross)!important}
+main>.bp-section .bp-about{padding-top:0!important;padding-bottom:0!important}
 @media (max-width:599px){
  :root{--bp-abstand-klein:20px;--bp-abstand-gross:40px}
  main>.bp-section{padding-top:var(--bp-abstand-gross)}
 }
+
+/* Startseite: Text im Zentrum-Abschnitt oben bündig zum Bild */
+main .bp-about{align-items:flex-start!important}
+main .bp-about>*{align-self:flex-start!important}
+
+/* Startseite: Kacheln (Lehrer, Lernen, Aktuelles) bleiben versetzt (Designelement); unten kein Extra-Abstand */
+main .bp-tiles{padding-bottom:0!important}
