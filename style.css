@@ -3,7 +3,7 @@ Theme Name: Bodhi Path Dortmund Modern
 Theme URI: https://www.bodhipath-dortmund.de
 Author: Bodhi Path Dortmund e.V.
 Description: Zweiter, jüngerer Entwurf für die Website von Bodhi Path Dortmund: große Fotos, kräftige Schrift, Handy zuerst (KI-unterstützt erstellt).
-Version: 0.1.21
+Version: 0.1.22
 Requires at least: 6.5
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -448,3 +448,17 @@ h1,h2,h3,.bp-hero-full h1,.bp-donate h2,.wp-block-post-content :is(h1,h2,h3),.bp
 @media (orientation:landscape) and (max-height:500px){
  .wp-site-blocks>header.wp-block-template-part{position:static!important}
 }
+
+/* === Kritik Startseite (Impeccable) === */
+.bp-when-where{margin:0;font-size:clamp(16px,1.6vw,18px);line-height:1.5;color:#EAF0F7}
+.bp-when-where strong{color:var(--m-gold)}
+.bp-nw{white-space:nowrap}
+.bp-kicker{text-wrap:balance}
+.bp-cal-list .r34ics-ajax-container.loading{height:auto!important;min-height:120px!important}
+.bp-cal-list:has(.r34ics-ajax-container.loading)::before{content:"Termine werden geladen …";display:block;color:#44505C;font-size:16px;padding:8px 0}
+.bp-tile{position:relative;transition:border-color .15s,box-shadow .15s}
+.bp-tile h3 a{text-decoration:none}
+.bp-tile h3::after{content:" →";color:#1B6F99}
+.bp-tile:hover,.bp-tile:focus-within{box-shadow:0 6px 18px rgba(11,42,74,.14)}
+.bp-tile h3 a:focus-visible{outline:3px solid #2F7DF6;outline-offset:6px;border-radius:8px}
+.wp-block-button .wp-block-button__link{text-decoration:none!important}
